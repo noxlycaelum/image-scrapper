@@ -114,7 +114,7 @@ async function sync(fnPage, fnFormat) {
     const successfulDownloads = results.filter(result => result !== null);
     appendValues(fnPage, urls);
     console.log('\x1b[32m%s\x1b[0m', `\n${successfulDownloads.length} files downloaded from r/${fnPage}, and cleared ${cleared.length} files with broken buffer.`);
-    process.exit(1);
+    process.exit(0);
   } catch (err) {
     console.error('\x1b[31m%s\x1b[0m', `\nError downloading files: ${err.message}`);
   }
